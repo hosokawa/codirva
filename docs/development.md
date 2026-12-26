@@ -94,7 +94,7 @@ Hover over **Projects** or focus its buttons to show **+** and **⋯**. Choose *
 
 Right-click a session name to open its context menu. For a stopped saved session on a reachable connection, **Start** opens a new shell and **Forget** removes the saved entry after checking that the session is still absent. Both actions are disabled while the session is running or its status cannot be checked.
 
-To send a prompt, launch Codex CLI or Claude Code in a tmux session with one window and one pane. When the agent is ready for input, type in Codirva’s prompt box. **Enter** inserts a newline. **Ctrl+Enter** or **Send** pastes and submits the prompt to the selected pane. The pane must have bracketed paste enabled and must not be in copy mode. Drafts are held per session while Codirva is open. Verify multiline and Japanese input with your agent before relying on it.
+To send a prompt, launch Codex CLI or Claude Code in a tmux session with one window and one pane. On WSL2, DSH is also supported. When the agent is ready for input, type in Codirva’s prompt box. **Enter** inserts a newline. **Ctrl+Enter** or **Send** pastes and submits the prompt to the selected pane. The pane must have bracketed paste enabled and must not be in copy mode. Drafts are held per session while Codirva is open. Verify multiline and Japanese input with your agent before relying on it.
 
 ## Run the regression tests
 
